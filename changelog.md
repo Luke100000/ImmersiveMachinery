@@ -1,3 +1,7 @@
+# 0.2.4
+
+* Fixed Copperfin accelerating uncontrollably in flowing water
+
 # 0.2.3
 
 * Renamed "Horn" to "Action" and added translation key

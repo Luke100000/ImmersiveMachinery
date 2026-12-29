@@ -19,6 +19,11 @@ public abstract class MachineEntity extends EngineVehicle {
     }
 
     @Override
+    public boolean isPushedByFluid() {
+        return isControlledByLocalInstance();
+    }
+
+    @Override
     public void tick() {
         // rolling interpolation
         prevRoll = roll;
@@ -30,6 +35,10 @@ public abstract class MachineEntity extends EngineVehicle {
         }
 
         super.tick();
+
+        if (!isControlledByLocalInstance()) {
+            setDeltaMovement(Vec3.ZERO);
+        }
     }
 
     @Override
