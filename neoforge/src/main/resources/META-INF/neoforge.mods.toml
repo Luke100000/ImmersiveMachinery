@@ -30,7 +30,7 @@ side = "BOTH"
 [[dependencies.immersive_machinery]]
 modId = "immersive_aircraft"
 type = "required"
-versionRange = "[1.6.0,)"
+versionRange = "[1.8.0,)"
 ordering = "AFTER"
 side = "BOTH"
 

@@ -8,7 +8,7 @@ import immersive_machinery.client.gui.screen.widgets.LegacyImageButton;
 import immersive_machinery.client.gui.screen.widgets.ToggleImageButton;
 import immersive_machinery.entity.BambooBee;
 import immersive_machinery.network.c2s.BambooBeeConfigurationUpdate;
-import net.minecraft.util.Util;
+import net.minecraft.client.gui.screens.ConfirmLinkScreen;
 import net.minecraft.client.gui.components.Button;
 import net.minecraft.client.gui.components.ImageButton;
 import net.minecraft.client.gui.components.Tooltip;
@@ -93,7 +93,7 @@ public class BambooBeeScreen extends VehicleScreen {
 
     private void openHelp() {
         try {
-            Util.getPlatform().openUri(URI.create("https://github.com/Luke100000/ImmersiveMachinery/wiki/Bamboo-Bee"));
+            ConfirmLinkScreen.confirmLinkNow(this, URI.create("https://github.com/Luke100000/ImmersiveMachinery/wiki/Bamboo-Bee"));
         } catch (Exception e) {
             Common.LOGGER.error("Failed to open help page", e);
         }
